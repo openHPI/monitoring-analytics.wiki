@@ -1,3 +1,8 @@
+## Prerequisites
+
+In order to use the monitoring-dashboard, you need a server running [docker](https://www.docker.com/).
+
+## Installation Process
 The installation is split in two parts:
 
 * [Deployment](https://github.com/openHPI/monitoring-analytics/wiki/Installation:-Deployment)
