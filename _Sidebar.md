@@ -8,4 +8,5 @@
       * [Inspect](https://github.com/openHPI/monitoring-analytics/wiki/Usage%3A%20Inspect%20Alerts)
       * [Configure](https://github.com/openHPI/monitoring-analytics/wiki/Usage%3A%20Configure%20Alerts)
       * [Create](https://github.com/openHPI/monitoring-analytics/wiki/Usage%3A%20Create%20Alerts)
+    * [Morgoth](https://github.com/openHPI/monitoring-analytics/wiki/Usage%3A%20Morgoth)
 
