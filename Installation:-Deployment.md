@@ -27,3 +27,6 @@
     | rhkkd1n1bbv2 | monitoring-dashboard_monitoring-frontend | replicated | 1/1      | friedow/monitoring-frontend:latest | *:8081-&gt;8080/tcp |
 
     Important: `Replicas` must be 1/1 for each entry.
+
+---
+[Installation ◀️](https://github.com/openHPI/monitoring-analytics/wiki/Installation) [▶️ Configuration](https://github.com/openHPI/monitoring-analytics/wiki/Installation%3A%20Configuration)
