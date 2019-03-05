@@ -29,6 +29,6 @@
     Important: `Replicas` must be 1/1 for each entry.
 
 ---
-<p align="center">
-<a href="https://github.com/openHPI/monitoring-analytics/wiki/Installation">Installation ◀️</a><a href="https://github.com/openHPI/monitoring-analytics/wiki/Installation%3A%20Configuration">▶️ Configuration</a>
-</p>
+<div align="center">
+<a href="https://github.com/openHPI/monitoring-analytics/wiki/Installation">Installation ◀️</a><a href="https://github.com/openHPI/monitoring-analytics/wiki/Installation%3A%20Configuration">▶️ Installation: Configuration</a>
+</div>
