@@ -2,4 +2,10 @@
   * [Installation](https://github.com/openHPI/monitoring-analytics/wiki/Installation)
     * [Deployment](https://github.com/openHPI/monitoring-analytics/wiki/Installation%3A%20Deployment)
     * [Configuration](https://github.com/openHPI/monitoring-analytics/wiki/Installation%3A%20Configuration)
+  * [Usage](https://github.com/openHPI/monitoring-analytics/wiki/Usage)
+    * [Overview](https://github.com/openHPI/monitoring-analytics/wiki/Usage%3A%20Overview)
+    * [Alerts](https://github.com/openHPI/monitoring-analytics/wiki/Usage%3A%20Alerts)
+      * [Inspect](https://github.com/openHPI/monitoring-analytics/wiki/Usage%3A%20Inspect%20Alerts)
+      * [Configure](https://github.com/openHPI/monitoring-analytics/wiki/Usage%3A%20Configure%20Alerts)
+      * [Create](https://github.com/openHPI/monitoring-analytics/wiki/Usage%3A%20Create%20Alerts)
 
