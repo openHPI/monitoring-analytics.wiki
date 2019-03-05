@@ -7,4 +7,4 @@ This wiki covers the deployment part of the monitoring-dashboard (moda) eco-syst
 ⬇️ The footer at the end of each wiki page serves quicklinks to get you back on track if you get lost.
 
 ---
-▶️ Continue to [Installation](https://github.com/openHPI/monitoring-analytics/wiki/Installation)
+[▶️ Installation](https://github.com/openHPI/monitoring-analytics/wiki/Installation)
