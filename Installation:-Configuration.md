@@ -22,3 +22,8 @@ The configuration file is mounted into the Kapacitor docker container as `/etc/k
     cp config/frontend/config-template.ts config/frontend/config.ts
     ```
  1. Adjust _all_ settings according to your needs (e.g. available `platforms` and the `baseURL`).
+
+---
+<div align="center">
+<a href="https://github.com/openHPI/monitoring-analytics/wiki/Installation%3A%20Deployment">Installation: Deployment ◀️</a><a href="https://github.com/openHPI/monitoring-analytics/wiki/Usage">▶️ Usage</a>
+</div>
