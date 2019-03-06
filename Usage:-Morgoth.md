@@ -1,4 +1,4 @@
-Morgoth is a anomaly detection framework for kapacitor written in go. You can check the [Github page](https://github.com/nathanielc/morgoth) or the [documentation](http://docs.morgoth.io/docs/) for more details. Details about the implementation can be found [here](https://godoc.org/github.com/nathanielc/morgoth).
+Morgoth is an anomaly detection framework for kapacitor written in go. You can check the [Github page](https://github.com/nathanielc/morgoth) or the [documentation](http://docs.morgoth.io/docs/) for more details. Details about the implementation can be found [here](https://godoc.org/github.com/nathanielc/morgoth).
 
 
 Kapacitor itself has the possibility to send alerts but simple thresholds or calculations are often insufficient in detecting anomalies. 
