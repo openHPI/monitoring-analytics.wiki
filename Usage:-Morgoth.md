@@ -13,5 +13,7 @@ At first Morgoth receives a time window and all corresponding data points. This 
 
 ---
 <div align="center">
-<a href="https://github.com/openHPI/monitoring-analytics/wiki/Usage%3A%20Create%20Alerts">Usage: Create Alerts ◀️</a><a href="#">🎊 You've made it to the end!</a>
+<a href="https://github.com/openHPI/monitoring-analytics/wiki/Usage%3A%20Create%20Alerts">Usage: Create Alerts ◀️</a><a href="https://github.com/openHPI/monitoring-analytics/wiki/Usage%3A%20Morgoth%3A%20Fingerprinter">▶️ Usage: Morgoth:Fingerpinter</a>
+
+
 </div>
