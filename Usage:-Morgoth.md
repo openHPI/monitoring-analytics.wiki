@@ -3,9 +3,11 @@ Morgoth is an anomaly detection framework for kapacitor written in go. You can c
 
 Kapacitor itself has the possibility to send alerts but simple thresholds or calculations are often insufficient in detecting anomalies. 
 
-That is why we include Morgoth to detect anomalies and unusual behavior in data streams. You could imagine a developement system which runs all tests once a day. These tests could fill the entire memory and thus would lead to an alert if you did simple threshold checking. Using Morgoth you would not get an alert since he knows this pattern and knows that it is frequent and thus not an anomaly.
+That is why we include Morgoth to detect anomalies and unusual behavior in data streams. You could imagine a developement system which runs all tests once a day. These tests could fill the entire memory and thus would lead to an alert if you did simple threshold checking. Using Morgoth you would not get an alert since he knows this pattern and knows that it is frequent and thus not an anomaly.     
 The second advantage of Morgoth is, that you do not need to know any concrete threshhold values. It is not necessary to check the system for, lets say, the highest 'normal' memory usage of your system or each concrete server, since Morgoths anomaly detection is based on the values it has seen so far.
 
+The general functionality of Morgoth is as follows:   
+At first Morgoth receives a time window and all corresponding data points. This sample is given to a _fingerprinter_ who calculates a _fingerprint_. Afterwards the frequency of the fingerprint is checked with the _Lossy Counting Algorithm_, which decides whether the fingerprint is frequent (non-anomalous) or rare (anomalous). The result is then sent to Kapacitor who will raise an alert if the fingerprint is anomalous.
 
 
 
