@@ -9,5 +9,5 @@
       * [Configure](https://github.com/openHPI/monitoring-analytics/wiki/Usage%3A%20Configure%20Alerts)
       * [Create](https://github.com/openHPI/monitoring-analytics/wiki/Usage%3A%20Create%20Alerts)
     * [Morgoth](https://github.com/openHPI/monitoring-analytics/wiki/Usage%3A%20Morgoth)
-      * 
+      * [Lossy Counting Algorithm](https://github.com/openHPI/monitoring-analytics/wiki/Usage:-Morgoth-Lossy-Counting-Algorithm)
       * [Fingerprinter](https://github.com/openHPI/monitoring-analytics/wiki/Usage:-Morgoth-Fingerprinter)
