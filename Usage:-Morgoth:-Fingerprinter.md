@@ -17,6 +17,12 @@ Therefore it stores the histogram of the sample data and stores them as fingerpr
 JSDIV takes 4 parameters as an input `jsMin` and `jsMax`, being the minimum and maximum expected value of the incomming distribution as well as `jsBinWidth` and `jsPValue`. `jsBinWidth` is responsible for the number of elements which will be included in each column of the diagram. Altering this value might have significant impact on the number of anomalies. The variable `jsPValue` is used as confidence for comparing fingerprints. The Higher it is the more fingerprints are assumed to be the same and the fewer anomalies are thrown.
 
 ## KSTEST Fingerprinter  
+The KSTEST implements the [Kolmogorov-Smirnov test](https://en.wikipedia.org/wiki/Kolmogorov%E2%80%93Smirnov_test), more specificaly the two-sample Kolmogorov–Smirnov test. As a Fingerprint the cummulative distribution function is used. The fingerprints are compared by computing the largest distance between two cummulative distribution functions and comparing it to a critical value.   
+There are six commonly used levels for the critical threshold which are also present in Morgoth. 
+The variable `ksConfidence` stores the chosen level, ranging from `0` to `5`. The higher the level is, the fewer anomalies are detected.
+
+## And Which Fingerprinter Should I Use?
+If we would knew a general and definite answer to this we could probably get some math prizes, but since we are ordinary IT students, we dont know. Unfortunately you have to try them and decide then, which works best for you. But we can offer you some hints from the developer of Morgoth [here](https://github.com/nathanielc/morgoth/issues/43).
 
 
 ---
