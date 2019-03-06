@@ -12,7 +12,11 @@ If you want to use this parameter the variable `sigmaDeviation` must be set. Usi
 
 ## JSDIV Fingerprinter
 
-The JSDIV Fingerprinter implements the calculation of the [Jensen-Shannon Divergence](https://en.wikipedia.org/wiki/Jensen%E2%80%93Shannon_divergence).
+The JSDIV fingerprinter implements the calculation of the [Jensen-Shannon Divergence](https://en.wikipedia.org/wiki/Jensen%E2%80%93Shannon_divergence).
+Therefore it stores the histogram of the sample data and stores them as fingerprint. The difference between two fingerprints is calculated and if it is below a certain threshhold, they are assumed to be the same.    
+JSDIV takes 4 parameters as an input `jsMin` and `jsMax`, being the minimum and maximum expected value of the incomming distribution as well as `jsBinWidth` and `jsPValue`. `jsBinWidth` is responsible for the number of elements which will be included in each column of the diagram. Altering this value might have significant impact on the number of anomalies. The variable `jsPValue` is used as confidence for comparing fingerprints. The Higher it is the more fingerprints are assumed to be the same and the fewer anomalies are thrown.
+
+## KSTEST Fingerprinter  
 
 
 ---
