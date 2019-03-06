@@ -27,4 +27,4 @@ If we would knew a general and definite answer to this we could probably get som
 
 ---
 <div align="center">
-<a href="https://github.com/openHPI/monitoring-analytics/wiki/Usage%3A%20Morgoth">Usage: Morgoth ◀️</a><a href="#">🎊 You've made it to the end!</a>
+<a href="https://github.com/openHPI/monitoring-analytics/wiki/Usage%3A%20Morgoth">Usage: Morgoth: Lossy Counting Algorithm ◀️</a><a href="#">🎊 You've made it to the end!</a>
