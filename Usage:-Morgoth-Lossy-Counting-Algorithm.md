@@ -20,6 +20,7 @@ The anomaly score is a result of Morgoth and is emitted. The anomaly score is
 `1 - average(support)`. 
 It says how frequent the emited anomaly was and might be helpful adjusting the alerts.
 If, for example, the anomaly score was 0.95, it would mean that the emitted anomaly has been seen only 5% of the time.
+The variable `morgothScoreField` is responsible for the field the anomaly score is written in.
 
 ---
 <div align="center">
