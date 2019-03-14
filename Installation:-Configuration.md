@@ -23,6 +23,9 @@ The configuration file is mounted into the Kapacitor docker container as `/etc/k
     ```
  1. Adjust _all_ settings according to your needs (e.g. available `platforms` and the `baseURL`).
 
+## Grafana (optional)
+To enable the integration of Grafana Panel iframes in the Front End, you should make sure that the `cookie_samesite` attribute is set to `none` if Grafana is using a different host than the Front End. ([Docs](http://docs.grafana.org/installation/configuration/#cookie-samesite))
+
 ---
 <div align="center">
 <a href="https://github.com/openHPI/monitoring-analytics/wiki/Installation%3A%20Deployment">Installation: Deployment ◀️</a><a href="https://github.com/openHPI/monitoring-analytics/wiki/Usage">▶️ Usage</a>
