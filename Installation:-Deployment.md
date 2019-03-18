@@ -4,6 +4,11 @@
     cd monitoring-analytics
     ```
 
+1. Create the socket file for morgoth
+    ```bash
+    touch config/kapacitor/morgoth-socket
+    ```
+
 1. Deploy the service using `compose` by executing 
     ```bash
     docker-compose up
