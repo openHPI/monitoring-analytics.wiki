@@ -1,5 +1,7 @@
 To create new rules for alerts, just click the `Create new Task` button in the alert settings view. This will open a modal window that enables you to create a new _task_ using predefined _task templates_. You just have to select the template that you want to use in the dropdown menu at the top. Then you can provide the name of the task and all necessary task variables for this concrete template. A click on the `Create Task` button will create this task for you and automatically enable it in Kapacitor.
 
+Important: Each task must contain the FQDN, Host and role in the GROUP BY clause to be able to display the correct values for them. 
+
 ## Available Task Templates
 With the installation of the monitoring dashboard, several predefined templates are shipped.
 The template definitions can be found in the [corresponding folder](https://github.com/openHPI/monitoring-analytics/tree/master/config/kapacitor/templates).
