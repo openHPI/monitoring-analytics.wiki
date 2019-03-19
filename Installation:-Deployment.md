@@ -30,6 +30,8 @@
     | w578dxwvxpj6 | monitoring-dashboard_mongo               | replicated | 1/1      | mongo:latest                       |                     |
     | w1izm80n48ky | monitoring-dashboard_monitoring-backend  | replicated | 1/1      | friedow/monitoring-backend:latest  | *:8082-&gt;3000/tcp |
     | rhkkd1n1bbv2 | monitoring-dashboard_monitoring-frontend | replicated | 1/1      | friedow/monitoring-frontend:latest | *:8081-&gt;8080/tcp |
+    |ys7exj4onmwi  | monitoring-dashboard_morgoth             | replicated | 1/1      | maximilianvoelker/morgoth:latest     |*:6767->6767/tcp
+
 
     Important: `Replicas` must be 1/1 for each entry.
 
