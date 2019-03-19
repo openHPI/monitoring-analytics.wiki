@@ -27,6 +27,21 @@ This could be for example used to emit warnings, as soon as the usage of a disk 
 Morgoth provides an anomaly detection based on the values observed so far.
 As this is a bit more complex, it has its [own chapter](https://github.com/openHPI/monitoring-analytics/wiki/Usage%3A%20Morgoth) in this wiki.
 
+## Filling a Task Template
+Different templates have different variables that must be set.
+When creating a new task, the dashboard will automatically provide the needed input fields for the currently chosen template.
+In the following, some variables the templates mostly have in common are briefly introduced by using an example.
+
+Using the most basic template, `hard threshold`, we want to emit a warning as soon as the _cpu load_ exceeds 75 % and a critical alert if the value is higher than 90 %.
+ * `measurement = "cpu"` (correlates to the measurements in your InfluxDB)
+ * `where_filter = lambda: TRUE` (this is the default, means that no where filter will be applied)
+ * `group_by = "host, role, system, fqdn"` (host is the most specific tag in this case, but the other, more high-level tags have to be included as well. Otherwise, they will be truncated and _not_ be available in the alert!)
+ * `grafanaPanelId = '1'` (the ID of the panel you configured in Grafana for this measurement)
+ * `grafanaDashboardName = 'abcdef/xvwxyz'` (the dashboard you configured the panel in)
+ * `crit lambda = "\\"usage_idle\\" < 10"` (the lambda expression to evaluate whether a measurement exceeds the limit. _usage\_idle_ is a field in each _cpu_ measurement in the InfluxDB/Telegraf)
+ * `warn lambda = "\\"usage_idle\\" < 25"`
+ * `topic string = "hardware"` (correlates to the four tiles in the dashboard _frontend_, _backend_, _network_ and _hardware_)
+
 ---
 <div align="center">
 <a href="https://github.com/openHPI/monitoring-analytics/wiki/Usage%3A%20Configure%20Alerts">Usage: Configure Alerts ◀️</a><a href="https://github.com/openHPI/monitoring-analytics/wiki/Usage%3A%20Morgoth">▶️ Usage: Morgoth</a>
