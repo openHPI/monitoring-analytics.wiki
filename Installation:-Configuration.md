@@ -10,7 +10,7 @@ The following settings might be important:
 
  * The hostname for Kapacitor itself, as well as the InfluxDB instance can be set. 
  * Kapacitor is configured to load all available templates and scripts from the [kapacitor directory](https://github.com/openHPI/monitoring-analytics/tree/master/config/kapacitor) at startup. This can be disabled in the `[load]` section. The directory in mounted in the docker container under `/home/kapacitor`. ([Docs](https://docs.influxdata.com/kapacitor/v1.5/guides/load_directory/))
- * In order not lose any data on restart, the `/var/lib/kapacitor` directory in the Kapacitor container is also a mounted volume. The physical path of this directory will `lib/kapacitor` within the cloned monitoring-analytics repository. ([Docs](https://docs.influxdata.com/kapacitor/v1.5/administration/subscription-management/))
+ * In order to not lose any data on restart, the `/var/lib/kapacitor` directory in the Kapacitor container is also a mounted volume. The physical path of this directory will `lib/kapacitor` within the cloned monitoring-analytics repository. ([Docs](https://docs.influxdata.com/kapacitor/v1.5/administration/subscription-management/))
  * Similar to the data storage, logs will also be persisted and can be found in the clones repository under `log/kapacitor`.
 
 An extensive description for the Kapacitor configuration can be found in the [official documentation](https://docs.influxdata.com/kapacitor/v1.5/administration/configuration/).
