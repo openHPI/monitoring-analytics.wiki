@@ -4,17 +4,22 @@ To create new rules for alerts, just click the `Create new Task` button in the a
 With the installation of the monitoring dashboard, several predefined templates are shipped.
 The template definitions can be found in the [corresponding folder](https://github.com/openHPI/monitoring-analytics/tree/master/config/kapacitor/templates).
 So far, the following templates are available and can be instantiated right away:
- * `Derivative Threshold`
  * `Hard Threshold`
+ * `Mean Threshold`
+ * `Derivative Threshold`
  * `Morgoth-[js|ks|sigma]+`
-
-### Derivative Threshold
-The derivation threshold template can be used to calculate the derivation of a value over an adjustable period of time.
-This could be for example used to emit warnings, as soon as the usage of a disk increases faster than usual.
 
 ### Hard Threshold
 If a certain value needs to be supervised, this template can should be used.
 For example, if an alert should be thrown as soon as the disk usage exceeds 80 %.
+
+### Mean Threshold
+This template works like the hard threshold template, but sudden and short spikes can be flattened by using the mean value instead of every single data point.
+In addition to the hard threshold parameters, a time window for calculating the mean value must be provided, as well as an interval when to start a new time window.
+
+### Derivative Threshold
+The derivation threshold template can be used to calculate the derivation of a value over an adjustable period of time.
+This could be for example used to emit warnings, as soon as the usage of a disk increases faster than usual.
 
 ### Morgoth Templates
 Morgoth provides an anomaly detection based on the values observed so far.
