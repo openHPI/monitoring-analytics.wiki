@@ -34,7 +34,7 @@ In the following, some variables the templates mostly have in common are briefly
 
 Using the most basic template, `hard threshold`, we want to emit a warning as soon as the _cpu load_ exceeds 75 % and a critical alert if the value is higher than 90 %.
  * `measurement = "cpu"` (correlates to the measurements in your InfluxDB)
- * `where_filter = lambda: TRUE` (this is the default, means that no where filter will be applied)
+ * `where_filter = "lambda: TRUE"` (this is the default, means that no where filter will be applied)
  * `group_by = "host, role, system, fqdn"` (host is the most specific tag in this case, but the other, more high-level tags have to be included as well. Otherwise, they will be truncated and _not_ be available in the alert!)
  * `grafanaPanelId = '1'` (the ID of the panel you configured in Grafana for this measurement)
  * `grafanaDashboardName = 'abcdef/xvwxyz'` (the dashboard you configured the panel in)
